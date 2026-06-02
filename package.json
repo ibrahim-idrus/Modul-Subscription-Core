@@ -1,0 +1,29 @@
+{
+  "name": "modul-subscription-core",
+  "version": "0.1.0",
+  "description": "Pure business logic for subscription management. Zero infrastructure dependencies.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest"
+  },
+  "keywords": [
+    "subscription",
+    "billing",
+    "saas",
+    "payment",
+    "state-machine",
+    "business-logic"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ibrahim-idrus/Modul-Subscription-Core.git"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3"
+  }
+}
